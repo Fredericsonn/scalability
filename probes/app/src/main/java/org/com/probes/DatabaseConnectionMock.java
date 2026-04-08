@@ -44,6 +44,7 @@ public class DatabaseConnectionMock {
 
         if (usageCount >= freezeAfter) {
             frozen = true;
+            Thread.sleep(3000);
             while (true) {
                 Thread.sleep(1000);
             }
